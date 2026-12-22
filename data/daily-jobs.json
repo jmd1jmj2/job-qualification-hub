@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-09-22T16:10:00-05:00",
-  "scanLabel": "Daily Job Scout - 2026-09-22",
+  "generatedAt": "2026-12-22T08:16:37-06:00",
+  "scanLabel": "Daily Job Scout - 2026-12-22",
   "jobs": [
+    {
+      "id": "draftkings-jr15541",
+      "title": "Senior Director, People Technology & Digital Experience",
+      "company": "DraftKings",
+      "location": "Remote US",
+      "salary": "$223,000–$278,700 base plus bonus, equity and benefits",
+      "url": "https://careers.draftkings.com/jobs/jr15541/senior-director-people-technology-digital-experience/",
+      "assessableUrl": true,
+      "jobDescription": "Directs people technology strategy, product roadmaps, employee workflow redesign and AI adoption. Partners with IT on architecture and investment decisions, manages Workday and related service performance, allocates resources and develops the team. Requires 10+ years of technology or transformation leadership in complex global organizations, architecture and integration knowledge, experience scaling AI and product-led delivery, and senior stakeholder influence.",
+      "fitLane": "HR Technology Strategy / Digital Experience / AI",
+      "scoutScore": 98,
+      "summary": "Strong strategic product and AI remit with competitive base pay; includes operational accountability.",
+      "foundDate": "2026-12-22",
+      "source": "DraftKings Careers"
+    },
+    {
+      "id": "workiva-r12879",
+      "title": "Senior Director of People Operations",
+      "company": "Workiva",
+      "location": "USA remote",
+      "salary": "$185,000–$315,000 base plus discretionary bonus and RSUs",
+      "url": "https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/Senior-Director-of-People-Operations_R12879",
+      "assessableUrl": true,
+      "jobDescription": "Partners with the Chief People Officer to translate strategy into operating models, oversee global employee services, Workday, workforce analytics and strategic programs. Leads AI-enabled modernization, portfolio governance, employee experience improvement and cross-functional alignment. Requires 12+ years of progressive HR experience and 8+ years leading global teams, HR operations architecture, digital transformation, privacy governance and executive communication. Vendor and portfolio management expertise preferred.",
+      "fitLane": "People Strategy / AI Transformation / Workforce Intelligence",
+      "scoutScore": 95,
+      "summary": "Broad transformation and analytics remit, balanced against significant service operations ownership.",
+      "foundDate": "2026-12-22",
+      "source": "Workiva Careers"
+    },
+    {
+      "id": "gartner-110315",
+      "title": "Sr Director Analyst, HR Technology/HR Data Governance and Management",
+      "company": "Gartner",
+      "location": "Remote US; West Coast preferred",
+      "salary": "$172,000–$202,500 base plus incentive",
+      "url": "https://jobs.gartner.com/jobs/job/110315-sr-director-analyst-hr-technology-hr-data-governance-and-management-remote-us/",
+      "assessableUrl": true,
+      "jobDescription": "Individual contributor advising CHROs on technology investments, HR data governance and AI. Produces research, market analysis, presentations and client recommendations, supports conferences and mentors analysts. Requires 12+ years of relevant HR technology or operations leadership, recent data governance ownership, enterprise HCM experience, privacy and AI governance knowledge, understanding of AI in manufacturing or field service, and strong analytical and speaking skills. Up to 25% travel and regular Asia-Pacific client engagement.",
+      "fitLane": "Executive Advisory / Thought Leadership / HR Technology",
+      "scoutScore": 94,
+      "summary": "Distinct advisory and research pivot; compensation and West Coast preference require confirmation.",
+      "foundDate": "2026-12-22",
+      "source": "Gartner Careers"
+    },
     {
       "id": "servicenow-sr-director-hr-ops-jb0073884",
       "title": "Senior Director, HR Operations (Strategy, Transformation & Enablement)",
@@ -48,21 +93,6 @@
       "source": "Alight Solutions public posting"
     },
     {
-      "id": "sunchemical-director-ai-transformation-6989",
-      "title": "Director, AI Transformation & Intelligent Business Enablement",
-      "company": "Sun Chemical",
-      "location": "Remote U.S. / Concord, CA",
-      "salary": "$200,000 - $260,000 base",
-      "url": "https://careers.sunchemical.com/job/Concord-Director%2C-AI-Transformation-%26-Intelligent-Business-Enablement-CA-94520/1424350300/",
-      "assessableUrl": true,
-      "jobDescription": "Leads the enterprise approach to applied AI across Sun Chemical/DIC Group, translating AI capability into measurable business value across commercial, manufacturing and functional teams. Owns the enterprise AI transformation roadmap; builds a federated AI Center of Excellence and governance model; partners with business and HR leaders on workforce impacts, process redesign and future-state skills; drives AI literacy and adoption; builds ROI/value-realization frameworks; advises senior leadership and boards; and navigates a global matrix. Requires 10+ years in business/strategy transformation or technology leadership, 3+ years owning AI/ML or advanced analytics/platform programs, enterprise transformation experience, executive communication and global stakeholder leadership.",
-      "fitLane": "AI Strategy / Enterprise Transformation / Workforce Capability",
-      "scoutScore": 98,
-      "summary": "Especially compelling because it combines AI strategy, transformation governance, workforce redesign and capability building in a global industrial environment.",
-      "foundDate": "2026-09-22",
-      "source": "Sun Chemical Careers"
-    },
-    {
       "id": "irhythm-director-ai-platform-transformation-jr1774",
       "title": "Director, AI Platform & Transformation",
       "company": "iRhythm Technologies",
@@ -106,21 +136,6 @@
       "summary": "Clean progression from HRIS leadership into global product strategy, roadmap ownership and HR technology innovation.",
       "foundDate": "2026-09-18",
       "source": "Hilton posting via current public listing"
-    },
-    {
-      "id": "deloitte-workforce-dimensions-transformation-sr-manager-359862",
-      "title": "Workforce Dimensions Transformation Senior Manager",
-      "company": "Deloitte",
-      "location": "United States - multiple locations",
-      "salary": "$180,200 - $355,100 base, plus possible discretionary annual incentive",
-      "url": "https://apply.deloitte.com/en_US/careers/InviteToApply?jobId=359862",
-      "assessableUrl": false,
-      "jobDescription": "Deloitte Human Capital consulting role helping organizations redesign work, workforce and operating models as AI, automation and digital transformation change enterprise value creation. Leads cross-functional teams developing workforce and organization strategies; aligns human capability, machine capacity and business goals; advises on workforce strategy, work design, operating models, organization effectiveness, skills, workforce analytics and AI impacts; structures complex client problems; develops executive recommendations; supports leadership alignment, business development, solution development and thought leadership. Requires 8+ years relevant experience, project/team leadership, business-development support and AI/digital transformation exposure. Recruiting is scheduled to close September 26, 2026 and travel is approximately 50%.",
-      "fitLane": "Workforce Strategy / AI Transformation / Executive Advisory",
-      "scoutScore": 94,
-      "summary": "Strong workforce-strategy and consulting stretch with major compensation upside; key tradeoffs are 50% travel and business-development expectations.",
-      "foundDate": "2026-09-17",
-      "source": "Deloitte / public posting"
     }
   ]
 }
