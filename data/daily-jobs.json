@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-23T08:03:57-06:00",
-  "scanLabel": "Daily Job Scout - 2026-12-23",
+  "generatedAt": "2026-12-24T08:51:41-06:00",
+  "scanLabel": "Daily Job Scout - 2026-12-24",
   "jobs": [
+    {
+      "id": "engine-7990038003",
+      "title": "Senior Director, Workforce Transformation",
+      "company": "Engine",
+      "location": "Remote US",
+      "salary": "$225,000–$270,000 base plus annual bonus and equity",
+      "url": "https://job-boards.greenhouse.io/engine/jobs/7990038003?gh_src=authenticjobs",
+      "assessableUrl": true,
+      "jobDescription": "Reports to the CPO and works with AI platform leaders to measure enterprise productivity, forecast capacity changes, and determine the optimal allocation of work among employees, outsourced labor and AI agents. Develops capacity models with Finance and business leaders, redesigns roles and career paths, defines future skills and AI literacy programs, and establishes responsible AI policies with Legal, Compliance and IT. Requires experience implementing workforce planning, job architecture and operating-model changes, modeling cost and quality tradeoffs, influencing functional executives, and understanding language models, agents and evaluation. Posting remains accessible with an application form on December 24, although its stated November 10 deadline includes an until-filled provision; confirm active recruiting.",
+      "fitLane": "Workforce Strategy / AI Transformation / Future of Work",
+      "scoutScore": 96,
+      "summary": "CPO-facing workforce redesign and AI capacity strategy; strong compensation, with specialized workforce modeling requirements and recruiting deadline caveat.",
+      "foundDate": "2026-12-24",
+      "source": "Engine Greenhouse careers"
+    },
     {
       "id": "draftkings-jr15541",
       "title": "Senior Director, People Technology & Digital Experience",
