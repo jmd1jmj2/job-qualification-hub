@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:51:41-06:00",
-  "scanLabel": "Daily Job Scout - 2026-12-24",
+  "generatedAt": "2026-12-25T08:40:55-06:00",
+  "scanLabel": "Daily Job Scout - 2026-12-25",
   "jobs": [
     {
       "id": "engine-7990038003",
@@ -123,21 +123,6 @@
       "source": "iRhythm Careers"
     },
     {
-      "id": "butterflymx-director-ai-strategy-transformation-20260922",
-      "title": "Director, AI Strategy & Transformation",
-      "company": "ButterflyMX",
-      "location": "United States / Remote",
-      "salary": "$200,000 - $300,000 base reported",
-      "url": "https://www.indeed.com/viewjob?jk=a6f7e2c653d038cd",
-      "assessableUrl": false,
-      "jobDescription": "Director-level role responsible for AI strategy and transformation across ButterflyMX. Current public posting describes ownership of an AI transformation roadmap balancing near-term wins with longer-term strategic investments. The role is positioned around enterprise AI strategy, transformation, adoption and business value rather than tactical system support. Public listings show a U.S. full-time role with a $200,000-$300,000 salary range.",
-      "fitLane": "AI Strategy / Business Transformation",
-      "scoutScore": 91,
-      "summary": "Compelling AI-strategy pivot with strong compensation; worth assessment once the full employer posting is accessible.",
-      "foundDate": "2026-09-22",
-      "source": "Current public ButterflyMX listing"
-    },
-    {
       "id": "hilton-sr-director-hr-tech-products-20260918",
       "title": "Senior Director, HR Technology Products",
       "company": "Hilton",
@@ -151,6 +136,21 @@
       "summary": "Clean progression from HRIS leadership into global product strategy, roadmap ownership and HR technology innovation.",
       "foundDate": "2026-09-18",
       "source": "Hilton posting via current public listing"
+    },
+    {
+      "id": "afs-4724444006",
+      "title": "Associate Director, HR Transformation & Enablement",
+      "company": "Accenture Federal Services",
+      "location": "Arlington, VA preferred; location negotiable",
+      "salary": "$150,900–$301,900 base in listed jurisdictions",
+      "url": "https://job-boards.greenhouse.io/accenturefederalservices/jobs/4724444006",
+      "assessableUrl": true,
+      "jobDescription": "Leads the transition to an AI-first HR operating model, partnering with the CIO on technology investment, vendor evaluation, business cases and multiyear roadmaps. Redesigns HR workflows using automation and agents, leads adoption and workforce analytics, and oversees selected HR centers of excellence or shared services. Measures service quality, capacity released by automation and actionable workforce insights. Requires 10+ years of progressive HR leadership, HR technology strategy and operating-model transformation, experience deploying emerging technologies, cross-functional change leadership and senior stakeholder influence. Federal contracting and people analytics or shared services leadership are preferred. Applications accepted on an ongoing basis.",
+      "fitLane": "HR Technology Strategy / AI Transformation / Workforce Intelligence",
+      "scoutScore": 95,
+      "summary": "Strong strategic HR modernization mandate with CIO partnership and substantial compensation upside; location flexibility and operational scope need confirmation.",
+      "foundDate": "2026-12-25",
+      "source": "Accenture Federal Services Greenhouse careers"
     }
   ]
 }
